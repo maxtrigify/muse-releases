@@ -1,10 +1,10 @@
 {
-  "version": "0.2.22",
-  "build": 150,
-  "date": "2026-12-08",
-  "artifactURL": "https://github.com/maxtrigify/muse-releases/releases/download/v0.2.22/Otto-0.2.22.zip",
-  "downloadURL": "https://github.com/maxtrigify/muse-releases/releases/download/v0.2.22/Otto-0.2.22.dmg",
-  "sha256": "b09807c038153178b13c7a58e4a73195fa3842a0d3d58cfe8fedc81717b6db34",
-  "byteCount": 75852432,
+  "version": "0.2.23",
+  "build": 151,
+  "date": "2026-12-14",
+  "artifactURL": "https://github.com/maxtrigify/muse-releases/releases/download/v0.2.23/Otto-0.2.23.zip",
+  "downloadURL": "https://github.com/maxtrigify/muse-releases/releases/download/v0.2.23/Otto-0.2.23.dmg",
+  "sha256": "b911df6bfc131a4cd54cfd8757c33a1fbd46ba77cc2dba588afb13d699d74e43",
+  "byteCount": 76065865,
   "minimumMacOSVersion": "15.0"
 }
